@@ -33,7 +33,7 @@ Mientras una app no está publicada, la tarjeta muestra al profesorado como prof
 
 - Asignaturas, códigos, ECTS, semestre y profesorado proceden de las fichas de la UMH del curso 2026-27: 2 obligatorias del módulo común (12 ECTS), 15 optativas de 3 ECTS (se eligen 6) y el TFM (30 ECTS). La web del máster habla todavía de 12 optativas; aquí se siguen las fichas.
 - Las fichas dan los nombres en mayúsculas y a menudo sin tildes. Se han normalizado (mayúsculas iniciales, tildes habituales, partículas en minúscula); cada persona debe confirmar su grafía al aceptar la coautoría.
-- Solo se muestra un ORCID cuando está verificado; el resto figura como «sin verificar» en `profesorado.csv`.
+- ORCID: búsqueda en la API pública de ORCID (dic 2026). Se acepta una coincidencia única de nombre y apellidos con afiliación UMH, o con publicaciones del campo de la asignatura; la columna `confianza_orcid` indica el criterio. Solo se muestra un ORCID verificado; el resto figura como «sin verificar» (con el candidato, si lo hay) en `profesorado.csv`.
 - No se incluye a quien la ficha marca como no vigente.
 
 ## Licencia
