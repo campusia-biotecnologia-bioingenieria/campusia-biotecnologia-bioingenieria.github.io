@@ -93,7 +93,7 @@ codigo,nombre,apellidos,rol,orcid,confianza_orcid,fuente_docencia,persona_umh
 8279,Iván,Quesada Moll,responsable,0000-0002-9808-514X,alta (búsqueda ORCID: nombre y afiliación UMH),"Ficha UMH 8279, curso 2026-27",persona_108341
 8279,Paloma,Alonso Magdalena,docente,0000-0003-1065-5388,alta (búsqueda ORCID: nombre y afiliación UMH),"Ficha UMH 8279, curso 2026-27",persona_121847
 8279,Laura,Marroquí Esclapez,docente,0000-0003-2931-9317,alta (búsqueda ORCID: nombre y afiliación UMH),"Ficha UMH 8279, curso 2026-27",persona_126078
-8279,Ángel,Nadal Navajas,docente,,sin verificar (no encontrado en ORCID),"Ficha UMH 8279, curso 2026-27",persona_3905
+8279,Ángel,Nadal Navajas,docente,0000-0003-4178-2152,alta (búsqueda ORCID: nombre y afiliación UMH),"Ficha UMH 8279, curso 2026-27",persona_3905
 8279,Reinaldo,Sousa dos Santos,externo,,sin verificar (no encontrado en ORCID),"Ficha UMH 8279, curso 2026-27",persona_238660
 8282,Ignacio,Moreno Soriano,responsable,0000-0002-1550-0601,alta (búsqueda ORCID: nombre y afiliación UMH),"Ficha UMH 8282, curso 2026-27",persona_4251
 8282,María del Mar,Sánchez López,docente,0000-0002-6286-0079,alta (búsqueda ORCID: nombre completo y afiliación UMH),"Ficha UMH 8282, curso 2026-27",persona_4271
