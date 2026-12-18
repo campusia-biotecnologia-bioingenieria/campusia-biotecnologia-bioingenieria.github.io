@@ -17,7 +17,7 @@ DATOS = RAIZ / "datos"
 HERR = RAIZ / "herramientas"
 
 DESARROLLO = {"nombre": "Fernando", "apellidos": "Borrás Rocher", "rol": "desarrollo", "orcid": "0000-0002-5519-4573"}
-ORG = "https://github.com/campusia-masterbioting"
+ORG = "https://github.com/campusia-biotecnologia-bioingenieria"
 GUIA = "https://www.umh.es/contenido/Estudios/:asi_m_{}/datos_es.html"
 COLORES = {"comun": "#0B6E69", "optativo": "#3A6EA5", "tfm": "#12262B"}
 ORDEN = {"responsable": 0, "docente": 1, "colaborador": 2, "externo": 3}

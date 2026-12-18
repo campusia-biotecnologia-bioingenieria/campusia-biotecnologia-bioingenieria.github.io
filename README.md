@@ -8,7 +8,7 @@ Las apps son para aprender, con experimentos simulados y datos ficticios. No sus
 
 ## Organización
 
-- Cada app tendrá su repositorio, `umh<código>` (por ejemplo `umh3615`), y se publicará en `https://campusia-masterbioting.github.io/umh<código>/`.
+- Cada app tendrá su repositorio, `umh<código>` (por ejemplo `umh3615`), y se publicará en `https://campusia-biotecnologia-bioingenieria.github.io/umh<código>/`.
 - Cada app es un solo HTML, en español (por defecto), inglés y portugués. Funciona sin clave de IA; la clave del estudiante activa un tutor estructurado según Kestin et al. (2025), [doi:10.1038/s41598-025-97652-6](https://doi.org/10.1038/s41598-025-97652-6).
 
 ## Actualizar el portal
