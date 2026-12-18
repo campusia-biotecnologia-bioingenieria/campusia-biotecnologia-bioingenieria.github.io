@@ -5,10 +5,10 @@ codigo,nombre,apellidos,rol,orcid,confianza_orcid,fuente_docencia,persona_umh
 3615,Isabel,Devesa Giner,docente,0000-0003-0922-453X,alta (búsqueda ORCID: nombre y afiliación UMH),"Ficha UMH 3615, curso 2026-27",persona_155872
 3615,Cristina,Soto Sánchez,docente,0000-0003-4447-5967,alta (búsqueda ORCID: nombre y afiliación UMH),"Ficha UMH 3615, curso 2026-27",persona_170367
 3615,Antonio Vicente,Ferrer-Montiel,docente,0000-0002-2973-6607,alta (búsqueda ORCID: nombre y afiliación UMH); coincide con el facilitado por el responsable del proyecto,"Ficha UMH 3615, curso 2026-27",persona_3704
-3615,Luis,Pérez García-Estañ,docente,,sin verificar (no encontrado en ORCID),"Ficha UMH 3615, curso 2026-27",persona_3728
+3615,Luis,Pérez García-Estañ,docente,0000-0003-4078-8763,alta (facilitado por el responsable del proyecto; nombre comprobado en ORCID),"Ficha UMH 3615, curso 2026-27",persona_3728
 3615,Pedro,Zapater Hernández,docente,0000-0001-7927-858X,alta (búsqueda ORCID: nombre y afiliación UMH),"Ficha UMH 3615, curso 2026-27",persona_3752
 3615,José Luis,Micol Molina,docente,0000-0002-0396-1750,alta (búsqueda ORCID con tildes: nombre y afiliación UMH),"Ficha UMH 3615, curso 2026-27",persona_3804
-3615,Cristina,Ripoll Orts,docente,,sin verificar (no encontrado en ORCID),"Ficha UMH 3615, curso 2026-27",persona_3826
+3615,Cristina,Ripoll Orts,docente,0000-0003-0935-8722,alta (facilitado por el responsable del proyecto; nombre comprobado en ORCID),"Ficha UMH 3615, curso 2026-27",persona_3826
 3615,Ana Belén,Ropero Lara,docente,0000-0002-6503-7598,alta (búsqueda ORCID: nombre y afiliación UMH),"Ficha UMH 3615, curso 2026-27",persona_5431
 3615,Francisco Javier,Gómez Pérez,docente,,sin verificar (no encontrado en ORCID),"Ficha UMH 3615, curso 2026-27",persona_5516
 3615,Enrique,Roche Collado,docente,,sin verificar (no encontrado en ORCID),"Ficha UMH 3615, curso 2026-27",persona_5525
@@ -74,7 +74,7 @@ codigo,nombre,apellidos,rol,orcid,confianza_orcid,fuente_docencia,persona_umh
 3626,Meuri del Camino,de Juan Romero,externo,,sin verificar (no encontrado en ORCID),"Ficha UMH 3626, curso 2026-27",persona_154057
 3627,María del Mar,Ortega-Villaizán Romo,responsable,0000-0003-2065-0601,alta (búsqueda ORCID: nombre completo y afiliación UMH),"Ficha UMH 3627, curso 2026-27",persona_140830
 3627,Antonio Vicente,Ferrer-Montiel,docente,0000-0002-2973-6607,alta (búsqueda ORCID: nombre y afiliación UMH); coincide con el facilitado por el responsable del proyecto,"Ficha UMH 3627, curso 2026-27",persona_3704
-3627,Luis,Pérez García-Estañ,docente,,sin verificar (no encontrado en ORCID),"Ficha UMH 3627, curso 2026-27",persona_3728
+3627,Luis,Pérez García-Estañ,docente,0000-0003-4078-8763,alta (facilitado por el responsable del proyecto; nombre comprobado en ORCID),"Ficha UMH 3627, curso 2026-27",persona_3728
 3627,Rubén José,Francés Guarinos,docente,0000-0001-5105-1201,alta (búsqueda ORCID con tildes: nombre y afiliación UMH),"Ficha UMH 3627, curso 2026-27",persona_5269
 3627,Asia,Fernández Carvajal,docente,0000-0003-2741-1427,alta (búsqueda ORCID: nombre y afiliación UMH),"Ficha UMH 3627, curso 2026-27",persona_5632
 3627,Verónica,Chico Gras,externo,0000-0001-6983-2786,alta (búsqueda ORCID: nombre y afiliación UMH),"Ficha UMH 3627, curso 2026-27",persona_123901
