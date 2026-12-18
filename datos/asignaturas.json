@@ -1,0 +1,20 @@
+[
+  {"codigo": 3615, "periodo": "comun", "modulo": "comun", "ects": 7.5, "es": "Actividad investigadora y su financiación", "en": "Research activities and funding", "pt": "Atividade de investigação e o seu financiamento"},
+  {"codigo": 3616, "periodo": "comun", "modulo": "comun", "ects": 4.5, "es": "Seminarios en biotecnología y bioingeniería", "en": "Seminars in biotechnology and bioengineering", "pt": "Seminários em biotecnologia e bioengenharia"},
+  {"codigo": 3619, "periodo": "opt1", "modulo": "optativo", "ects": 3, "es": "Nanobiotecnología", "en": "Nanobiotechnology", "pt": "Nanobiotecnologia"},
+  {"codigo": 3620, "periodo": "opt1", "modulo": "optativo", "ects": 3, "es": "Toxicología y farmacología", "en": "Toxicology and pharmacology", "pt": "Toxicologia e farmacologia"},
+  {"codigo": 3621, "periodo": "opt1", "modulo": "optativo", "ects": 3, "es": "Materiales biotecnológicos", "en": "Biotechnological materials", "pt": "Materiais biotecnológicos"},
+  {"codigo": 3622, "periodo": "opt1", "modulo": "optativo", "ects": 3, "es": "Desarrollo de medicamentos para la vía oral: optimización biofarmacéutica y farmacocinética", "en": "Development of oral medication: biopharmaceutical and pharmacokinetic optimization", "pt": "Desenvolvimento de medicamentos para a via oral: otimização biofarmacêutica e farmacocinética"},
+  {"codigo": 8278, "periodo": "opt1", "modulo": "optativo", "ects": 3, "es": "Biotecnología en nutracéuticos", "en": "Biotechnology in nutraceuticals", "pt": "Biotecnologia em nutracêuticos"},
+  {"codigo": 8279, "periodo": "opt1", "modulo": "optativo", "ects": 3, "es": "Aspectos celulares y moleculares de la diabetes y la obesidad", "en": "Cellular and molecular aspects of diabetes and obesity", "pt": "Aspetos celulares e moleculares da diabetes e da obesidade"},
+  {"codigo": 8282, "periodo": "opt1", "modulo": "optativo", "ects": 3, "es": "Biofotónica", "en": "Biophotonics", "pt": "Biofotónica"},
+  {"codigo": 8284, "periodo": "opt1", "modulo": "optativo", "ects": 3, "es": "Tecnologías aplicadas a la salud", "en": "Technologies applied to health", "pt": "Tecnologias aplicadas à saúde"},
+  {"codigo": 3623, "periodo": "opt2", "modulo": "optativo", "ects": 3, "es": "Reconocimiento molecular y diseño racional", "en": "Molecular recognition and rational design", "pt": "Reconhecimento molecular e desenho racional"},
+  {"codigo": 3624, "periodo": "opt2", "modulo": "optativo", "ects": 3, "es": "Síntesis orgánica avanzada", "en": "Advanced organic synthesis", "pt": "Síntese orgânica avançada"},
+  {"codigo": 3625, "periodo": "opt2", "modulo": "optativo", "ects": 3, "es": "Avances en genética", "en": "Advances in genetics", "pt": "Avanços em genética"},
+  {"codigo": 3626, "periodo": "opt2", "modulo": "optativo", "ects": 3, "es": "Bases moleculares de la transducción de señales y el cáncer", "en": "Molecular bases of signal transduction and cancer", "pt": "Bases moleculares da transdução de sinais e do cancro"},
+  {"codigo": 3627, "periodo": "opt2", "modulo": "optativo", "ects": 3, "es": "Desarrollo biotecnológico de nuevos agentes activos", "en": "Biotechnological development of new active agents", "pt": "Desenvolvimento biotecnológico de novos agentes ativos"},
+  {"codigo": 3628, "periodo": "opt2", "modulo": "optativo", "ects": 3, "es": "Ingeniería biomédica", "en": "Biomedical engineering", "pt": "Engenharia biomédica"},
+  {"codigo": 8283, "periodo": "opt2", "modulo": "optativo", "ects": 3, "es": "Transferencia e innovación en nutrición", "en": "Transfer and innovation in nutrition", "pt": "Transferência e inovação em nutrição"},
+  {"codigo": 3629, "periodo": "tfm", "modulo": "tfm", "ects": 30, "es": "Trabajo fin de máster", "en": "Final master's project", "pt": "Trabalho final de mestrado"}
+]
